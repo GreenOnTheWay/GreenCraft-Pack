@@ -37,7 +37,7 @@ metafile = true
 
 [[files]]
 file = "mods/lithium.pw.toml"
-hash = "e8e6144349f5fa4f67ed2b8515696ca319df9b70d1f3b8a2940548ec867a2040"
+hash = "97a10ae5e3fb5fc4c9327d8d75bc92b81e768371fb72d5ce784fa9dc422eff7b"
 metafile = true
 
 [[files]]
