@@ -1,12 +1,12 @@
 name = "GreenCraft"
 author = "GreenOnTheWay"
-version = "26.3-2.0.15"
+version = "26.3-2.0.16"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "32ddc2c1a10e15a0e4f9f6e59b9fd9fd60744bcc64fb0cf82a97db4a61d1e06d"
+hash = "32494b56d4a17ef36293cd424d7b8f0ac1ff4a46c7adc534d458ded967652054"
 
 [versions]
 minecraft = "26.3"
